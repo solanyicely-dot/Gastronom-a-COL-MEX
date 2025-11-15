@@ -1,0 +1,14 @@
+body{
+ background-color: #E6FCF8;
+ font-family: Britannic Bold;
+}
+h1{
+color: darkblue;
+text-align: center;
+}
+
+p {
+  color: black;
+  font-size:18px;
+  margin: 20px;
+}
